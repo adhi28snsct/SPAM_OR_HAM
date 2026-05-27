@@ -1,0 +1,103 @@
+=====================================================
+        SMS SPAM CLASSIFIER MODEL EVALUATION METRICS 
+=====================================================
+
+1. SUMMARY COMPARISON TABLE
+-----------------------------------------------------
+                   Model  Accuracy  Precision  Recall  F1-Score
+ Multinomial Naive Bayes    0.9681     1.0000  0.7481    0.8559
+     Logistic Regression    0.9545     0.9468  0.6794    0.7911
+  Support Vector Machine    0.9778     0.9500  0.8702    0.9084
+Random Forest Classifier    0.9758     0.9907  0.8168    0.8954
+
+2. DETAILED CLASSIFICATION REPORTS & CONFUSION MATRICES
+-----------------------------------------------------
+
+=== Multinomial Naive Bayes ===
+Classification Report:
+              precision    recall  f1-score   support
+
+         Ham       0.96      1.00      0.98       903
+        Spam       1.00      0.75      0.86       131
+
+    accuracy                           0.97      1034
+   macro avg       0.98      0.87      0.92      1034
+weighted avg       0.97      0.97      0.97      1034
+
+Confusion Matrix:
+  TN: 903   FP: 0    
+  FN: 33    TP: 98   
+Percentages:
+  True Negative (Ham correctly identified): 87.33%
+  False Positive (Ham marked as Spam):      0.00%
+  False Negative (Spam missed):             3.19%
+  True Positive (Spam correctly identified): 9.48%
+
+==================================================
+
+=== Logistic Regression ===
+Classification Report:
+              precision    recall  f1-score   support
+
+         Ham       0.96      0.99      0.97       903
+        Spam       0.95      0.68      0.79       131
+
+    accuracy                           0.95      1034
+   macro avg       0.95      0.84      0.88      1034
+weighted avg       0.95      0.95      0.95      1034
+
+Confusion Matrix:
+  TN: 898   FP: 5    
+  FN: 42    TP: 89   
+Percentages:
+  True Negative (Ham correctly identified): 86.85%
+  False Positive (Ham marked as Spam):      0.48%
+  False Negative (Spam missed):             4.06%
+  True Positive (Spam correctly identified): 8.61%
+
+==================================================
+
+=== Support Vector Machine ===
+Classification Report:
+              precision    recall  f1-score   support
+
+         Ham       0.98      0.99      0.99       903
+        Spam       0.95      0.87      0.91       131
+
+    accuracy                           0.98      1034
+   macro avg       0.97      0.93      0.95      1034
+weighted avg       0.98      0.98      0.98      1034
+
+Confusion Matrix:
+  TN: 897   FP: 6    
+  FN: 17    TP: 114  
+Percentages:
+  True Negative (Ham correctly identified): 86.75%
+  False Positive (Ham marked as Spam):      0.58%
+  False Negative (Spam missed):             1.64%
+  True Positive (Spam correctly identified): 11.03%
+
+==================================================
+
+=== Random Forest Classifier ===
+Classification Report:
+              precision    recall  f1-score   support
+
+         Ham       0.97      1.00      0.99       903
+        Spam       0.99      0.82      0.90       131
+
+    accuracy                           0.98      1034
+   macro avg       0.98      0.91      0.94      1034
+weighted avg       0.98      0.98      0.97      1034
+
+Confusion Matrix:
+  TN: 902   FP: 1    
+  FN: 24    TP: 107  
+Percentages:
+  True Negative (Ham correctly identified): 87.23%
+  False Positive (Ham marked as Spam):      0.10%
+  False Negative (Spam missed):             2.32%
+  True Positive (Spam correctly identified): 10.35%
+
+==================================================
+

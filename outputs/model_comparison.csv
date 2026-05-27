@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1-Score
+Multinomial Naive Bayes,0.9681,1.0,0.7481,0.8559
+Logistic Regression,0.9545,0.9468,0.6794,0.7911
+Support Vector Machine,0.9778,0.95,0.8702,0.9084
+Random Forest Classifier,0.9758,0.9907,0.8168,0.8954

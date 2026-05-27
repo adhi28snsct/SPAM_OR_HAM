@@ -1,0 +1,11 @@
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Local/System Files
+.DS_Store
+Thumbs.db
